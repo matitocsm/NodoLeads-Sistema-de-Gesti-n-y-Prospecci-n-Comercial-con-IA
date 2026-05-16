@@ -1,0 +1,514 @@
+grupo,tipo,tabla
+Automotive,car_dealer,A
+Automotive,car_rental,A
+Automotive,car_repair,A
+Automotive,car_wash,A
+Automotive,ebike_charging_station,A
+Automotive,electric_vehicle_charging_station,A
+Automotive,gas_station,A
+Automotive,parking,A
+Automotive,parking_garage,A
+Automotive,parking_lot,A
+Automotive,rest_stop,A
+Automotive,tire_shop,A
+Automotive,truck_dealer,A
+Business,business_center,A
+Business,corporate_office,A
+Business,coworking_space,A
+Business,farm,A
+Business,manufacturer,A
+Business,ranch,A
+Business,supplier,A
+Business,television_studio,A
+Culture,art_gallery,A
+Culture,art_museum,A
+Culture,art_studio,A
+Culture,auditorium,A
+Culture,castle,A
+Culture,cultural_landmark,A
+Culture,fountain,A
+Culture,historical_place,A
+Culture,history_museum,A
+Culture,monument,A
+Culture,museum,A
+Culture,performing_arts_theater,A
+Culture,sculpture,A
+Education,academic_department,A
+Education,educational_institution,A
+Education,library,A
+Education,preschool,A
+Education,primary_school,A
+Education,research_institute,A
+Education,school,A
+Education,secondary_school,A
+Education,university,A
+Entertainment and Recreation,adventure_sports_center,A
+Entertainment and Recreation,amphitheatre,A
+Entertainment and Recreation,amusement_center,A
+Entertainment and Recreation,amusement_park,A
+Entertainment and Recreation,aquarium,A
+Entertainment and Recreation,banquet_hall,A
+Entertainment and Recreation,barbecue_area,A
+Entertainment and Recreation,botanical_garden,A
+Entertainment and Recreation,bowling_alley,A
+Entertainment and Recreation,casino,A
+Entertainment and Recreation,childrens_camp,A
+Entertainment and Recreation,city_park,A
+Entertainment and Recreation,comedy_club,A
+Entertainment and Recreation,community_center,A
+Entertainment and Recreation,concert_hall,A
+Entertainment and Recreation,convention_center,A
+Entertainment and Recreation,cultural_center,A
+Entertainment and Recreation,cycling_park,A
+Entertainment and Recreation,dance_hall,A
+Entertainment and Recreation,dog_park,A
+Entertainment and Recreation,event_venue,A
+Entertainment and Recreation,ferris_wheel,A
+Entertainment and Recreation,garden,A
+Entertainment and Recreation,go_karting_venue,A
+Entertainment and Recreation,hiking_area,A
+Entertainment and Recreation,historical_landmark,A
+Entertainment and Recreation,indoor_playground,A
+Entertainment and Recreation,internet_cafe,A
+Entertainment and Recreation,karaoke,A
+Entertainment and Recreation,live_music_venue,A
+Entertainment and Recreation,marina,A
+Entertainment and Recreation,miniature_golf_course,A
+Entertainment and Recreation,movie_rental,A
+Entertainment and Recreation,movie_theater,A
+Entertainment and Recreation,national_park,A
+Entertainment and Recreation,night_club,A
+Entertainment and Recreation,observation_deck,A
+Entertainment and Recreation,off_roading_area,A
+Entertainment and Recreation,opera_house,A
+Entertainment and Recreation,paintball_center,A
+Entertainment and Recreation,park,A
+Entertainment and Recreation,philharmonic_hall,A
+Entertainment and Recreation,picnic_ground,A
+Entertainment and Recreation,planetarium,A
+Entertainment and Recreation,plaza,A
+Entertainment and Recreation,roller_coaster,A
+Entertainment and Recreation,skateboard_park,A
+Entertainment and Recreation,state_park,A
+Entertainment and Recreation,tourist_attraction,A
+Entertainment and Recreation,video_arcade,A
+Entertainment and Recreation,vineyard,A
+Entertainment and Recreation,visitor_center,A
+Entertainment and Recreation,water_park,A
+Entertainment and Recreation,wedding_venue,A
+Entertainment and Recreation,wildlife_park,A
+Entertainment and Recreation,wildlife_refuge,A
+Entertainment and Recreation,zoo,A
+Facilities,public_bath,A
+Facilities,public_bathroom,A
+Facilities,stable,A
+Finance,accounting,A
+Finance,atm,A
+Finance,bank,A
+Food and Drink,acai_shop,A
+Food and Drink,afghani_restaurant,A
+Food and Drink,african_restaurant,A
+Food and Drink,american_restaurant,A
+Food and Drink,argentinian_restaurant,A
+Food and Drink,asian_fusion_restaurant,A
+Food and Drink,asian_restaurant,A
+Food and Drink,australian_restaurant,A
+Food and Drink,austrian_restaurant,A
+Food and Drink,bagel_shop,A
+Food and Drink,bakery,A
+Food and Drink,bangladeshi_restaurant,A
+Food and Drink,bar,A
+Food and Drink,bar_and_grill,A
+Food and Drink,barbecue_restaurant,A
+Food and Drink,basque_restaurant,A
+Food and Drink,bavarian_restaurant,A
+Food and Drink,beer_garden,A
+Food and Drink,belgian_restaurant,A
+Food and Drink,bistro,A
+Food and Drink,brazilian_restaurant,A
+Food and Drink,breakfast_restaurant,A
+Food and Drink,brewery,A
+Food and Drink,brewpub,A
+Food and Drink,british_restaurant,A
+Food and Drink,brunch_restaurant,A
+Food and Drink,buffet_restaurant,A
+Food and Drink,burmese_restaurant,A
+Food and Drink,burrito_restaurant,A
+Food and Drink,cafe,A
+Food and Drink,cafeteria,A
+Food and Drink,cajun_restaurant,A
+Food and Drink,cake_shop,A
+Food and Drink,californian_restaurant,A
+Food and Drink,cambodian_restaurant,A
+Food and Drink,candy_store,A
+Food and Drink,cantonese_restaurant,A
+Food and Drink,caribbean_restaurant,A
+Food and Drink,cat_cafe,A
+Food and Drink,chicken_restaurant,A
+Food and Drink,chicken_wings_restaurant,A
+Food and Drink,chilean_restaurant,A
+Food and Drink,chinese_noodle_restaurant,A
+Food and Drink,chinese_restaurant,A
+Food and Drink,chocolate_factory,A
+Food and Drink,chocolate_shop,A
+Food and Drink,cocktail_bar,A
+Food and Drink,coffee_roastery,A
+Food and Drink,coffee_shop,A
+Food and Drink,coffee_stand,A
+Food and Drink,colombian_restaurant,A
+Food and Drink,confectionery,A
+Food and Drink,croatian_restaurant,A
+Food and Drink,cuban_restaurant,A
+Food and Drink,czech_restaurant,A
+Food and Drink,danish_restaurant,A
+Food and Drink,deli,A
+Food and Drink,dessert_restaurant,A
+Food and Drink,dessert_shop,A
+Food and Drink,dim_sum_restaurant,A
+Food and Drink,diner,A
+Food and Drink,dog_cafe,A
+Food and Drink,donut_shop,A
+Food and Drink,dumpling_restaurant,A
+Food and Drink,dutch_restaurant,A
+Food and Drink,eastern_european_restaurant,A
+Food and Drink,ethiopian_restaurant,A
+Food and Drink,european_restaurant,A
+Food and Drink,falafel_restaurant,A
+Food and Drink,family_restaurant,A
+Food and Drink,fast_food_restaurant,A
+Food and Drink,filipino_restaurant,A
+Food and Drink,fine_dining_restaurant,A
+Food and Drink,fish_and_chips_restaurant,A
+Food and Drink,fondue_restaurant,A
+Food and Drink,food_court,A
+Food and Drink,french_restaurant,A
+Food and Drink,fusion_restaurant,A
+Food and Drink,gastropub,A
+Food and Drink,german_restaurant,A
+Food and Drink,greek_restaurant,A
+Food and Drink,gyro_restaurant,A
+Food and Drink,halal_restaurant,A
+Food and Drink,hamburger_restaurant,A
+Food and Drink,hawaiian_restaurant,A
+Food and Drink,hookah_bar,A
+Food and Drink,hot_dog_restaurant,A
+Food and Drink,hot_dog_stand,A
+Food and Drink,hot_pot_restaurant,A
+Food and Drink,hungarian_restaurant,A
+Food and Drink,ice_cream_shop,A
+Food and Drink,indian_restaurant,A
+Food and Drink,indonesian_restaurant,A
+Food and Drink,irish_pub,A
+Food and Drink,irish_restaurant,A
+Food and Drink,israeli_restaurant,A
+Food and Drink,italian_restaurant,A
+Food and Drink,japanese_curry_restaurant,A
+Food and Drink,japanese_izakaya_restaurant,A
+Food and Drink,japanese_restaurant,A
+Food and Drink,juice_shop,A
+Food and Drink,kebab_shop,A
+Food and Drink,korean_barbecue_restaurant,A
+Food and Drink,korean_restaurant,A
+Food and Drink,latin_american_restaurant,A
+Food and Drink,lebanese_restaurant,A
+Food and Drink,lounge_bar,A
+Food and Drink,malaysian_restaurant,A
+Food and Drink,meal_delivery,A
+Food and Drink,meal_takeaway,A
+Food and Drink,mediterranean_restaurant,A
+Food and Drink,mexican_restaurant,A
+Food and Drink,middle_eastern_restaurant,A
+Food and Drink,mongolian_barbecue_restaurant,A
+Food and Drink,moroccan_restaurant,A
+Food and Drink,noodle_shop,A
+Food and Drink,north_indian_restaurant,A
+Food and Drink,oyster_bar_restaurant,A
+Food and Drink,pakistani_restaurant,A
+Food and Drink,pastry_shop,A
+Food and Drink,persian_restaurant,A
+Food and Drink,peruvian_restaurant,A
+Food and Drink,pizza_delivery,A
+Food and Drink,pizza_restaurant,A
+Food and Drink,polish_restaurant,A
+Food and Drink,portuguese_restaurant,A
+Food and Drink,pub,A
+Food and Drink,ramen_restaurant,A
+Food and Drink,restaurant,A
+Food and Drink,romanian_restaurant,A
+Food and Drink,russian_restaurant,A
+Food and Drink,salad_shop,A
+Food and Drink,sandwich_shop,A
+Food and Drink,scandinavian_restaurant,A
+Food and Drink,seafood_restaurant,A
+Food and Drink,shawarma_restaurant,A
+Food and Drink,snack_bar,A
+Food and Drink,soul_food_restaurant,A
+Food and Drink,soup_restaurant,A
+Food and Drink,south_american_restaurant,A
+Food and Drink,south_indian_restaurant,A
+Food and Drink,southwestern_us_restaurant,A
+Food and Drink,spanish_restaurant,A
+Food and Drink,sports_bar,A
+Food and Drink,sri_lankan_restaurant,A
+Food and Drink,steak_house,A
+Food and Drink,sushi_restaurant,A
+Food and Drink,swiss_restaurant,A
+Food and Drink,taco_restaurant,A
+Food and Drink,taiwanese_restaurant,A
+Food and Drink,tapas_restaurant,A
+Food and Drink,tea_house,A
+Food and Drink,tex_mex_restaurant,A
+Food and Drink,thai_restaurant,A
+Food and Drink,tibetan_restaurant,A
+Food and Drink,tonkatsu_restaurant,A
+Food and Drink,turkish_restaurant,A
+Food and Drink,ukrainian_restaurant,A
+Food and Drink,vegan_restaurant,A
+Food and Drink,vegetarian_restaurant,A
+Food and Drink,vietnamese_restaurant,A
+Food and Drink,western_restaurant,A
+Food and Drink,wine_bar,A
+Food and Drink,winery,A
+Food and Drink,yakiniku_restaurant,A
+Food and Drink,yakitori_restaurant,A
+Geographical Areas,administrative_area_level_1,A
+Geographical Areas,administrative_area_level_2,A
+Geographical Areas,country,A
+Geographical Areas,locality,A
+Geographical Areas,postal_code,A
+Geographical Areas,school_district,A
+Government,city_hall,A
+Government,courthouse,A
+Government,embassy,A
+Government,fire_station,A
+Government,government_office,A
+Government,local_government_office,A
+Government,police,A
+Government,post_office,A
+Health and Wellness,chiropractor,A
+Health and Wellness,dental_clinic,A
+Health and Wellness,dentist,A
+Health and Wellness,doctor,A
+Health and Wellness,drugstore,A
+Health and Wellness,general_hospital,A
+Health and Wellness,hospital,A
+Health and Wellness,massage,A
+Health and Wellness,massage_spa,A
+Health and Wellness,medical_center,A
+Health and Wellness,medical_clinic,A
+Health and Wellness,medical_lab,A
+Health and Wellness,pharmacy,A
+Health and Wellness,physiotherapist,A
+Health and Wellness,sauna,A
+Health and Wellness,skin_care_clinic,A
+Health and Wellness,spa,A
+Health and Wellness,tanning_studio,A
+Health and Wellness,wellness_center,A
+Health and Wellness,yoga_studio,A
+Housing,apartment_building,A
+Housing,apartment_complex,A
+Housing,condominium_complex,A
+Housing,housing_complex,A
+Lodging,bed_and_breakfast,A
+Lodging,budget_japanese_inn,A
+Lodging,campground,A
+Lodging,camping_cabin,A
+Lodging,cottage,A
+Lodging,extended_stay_hotel,A
+Lodging,farmstay,A
+Lodging,guest_house,A
+Lodging,hostel,A
+Lodging,hotel,A
+Lodging,inn,A
+Lodging,japanese_inn,A
+Lodging,lodging,A
+Lodging,mobile_home_park,A
+Lodging,motel,A
+Lodging,private_guest_room,A
+Lodging,resort_hotel,A
+Lodging,rv_park,A
+Natural Features,beach,A
+Natural Features,island,A
+Natural Features,lake,A
+Natural Features,mountain_peak,A
+Natural Features,nature_preserve,A
+Natural Features,river,A
+Natural Features,scenic_spot,A
+Natural Features,woods,A
+Places of Worship,buddhist_temple,A
+Places of Worship,church,A
+Places of Worship,hindu_temple,A
+Places of Worship,mosque,A
+Places of Worship,shinto_shrine,A
+Places of Worship,synagogue,A
+Services,aircraft_rental_service,A
+Services,association_or_organization,A
+Services,astrologer,A
+Services,barber_shop,A
+Services,beautician,A
+Services,beauty_salon,A
+Services,body_art_service,A
+Services,catering_service,A
+Services,cemetery,A
+Services,chauffeur_service,A
+Services,child_care_agency,A
+Services,consultant,A
+Services,courier_service,A
+Services,electrician,A
+Services,employment_agency,A
+Services,florist,A
+Services,food_delivery,A
+Services,foot_care,A
+Services,funeral_home,A
+Services,hair_care,A
+Services,hair_salon,A
+Services,insurance_agency,A
+Services,laundry,A
+Services,lawyer,A
+Services,locksmith,A
+Services,makeup_artist,A
+Services,marketing_consultant,A
+Services,moving_company,A
+Services,nail_salon,A
+Services,non_profit_organization,A
+Services,painter,A
+Services,pet_boarding_service,A
+Services,pet_care,A
+Services,plumber,A
+Services,psychic,A
+Services,real_estate_agency,A
+Services,roofing_contractor,A
+Services,service,A
+Services,shipping_service,A
+Services,storage,A
+Services,summer_camp_organizer,A
+Services,tailor,A
+Services,telecommunications_service_provider,A
+Services,tour_agency,A
+Services,tourist_information_center,A
+Services,travel_agency,A
+Services,veterinary_care,A
+Shopping,asian_grocery_store,A
+Shopping,auto_parts_store,A
+Shopping,bicycle_store,A
+Shopping,book_store,A
+Shopping,building_materials_store,A
+Shopping,butcher_shop,A
+Shopping,cell_phone_store,A
+Shopping,clothing_store,A
+Shopping,convenience_store,A
+Shopping,cosmetics_store,A
+Shopping,department_store,A
+Shopping,discount_store,A
+Shopping,discount_supermarket,A
+Shopping,electronics_store,A
+Shopping,farmers_market,A
+Shopping,flea_market,A
+Shopping,food_store,A
+Shopping,furniture_store,A
+Shopping,garden_center,A
+Shopping,general_store,A
+Shopping,gift_shop,A
+Shopping,grocery_store,A
+Shopping,hardware_store,A
+Shopping,health_food_store,A
+Shopping,home_goods_store,A
+Shopping,home_improvement_store,A
+Shopping,hypermarket,A
+Shopping,jewelry_store,A
+Shopping,liquor_store,A
+Shopping,market,A
+Shopping,pet_store,A
+Shopping,shoe_store,A
+Shopping,shopping_mall,A
+Shopping,sporting_goods_store,A
+Shopping,sportswear_store,A
+Shopping,store,A
+Shopping,supermarket,A
+Shopping,tea_store,A
+Shopping,thrift_store,A
+Shopping,toy_store,A
+Shopping,warehouse_store,A
+Shopping,wholesaler,A
+Shopping,womens_clothing_store,A
+Sports,arena,A
+Sports,athletic_field,A
+Sports,fishing_charter,A
+Sports,fishing_pier,A
+Sports,fishing_pond,A
+Sports,fitness_center,A
+Sports,golf_course,A
+Sports,gym,A
+Sports,ice_skating_rink,A
+Sports,indoor_golf_course,A
+Sports,playground,A
+Sports,race_course,A
+Sports,ski_resort,A
+Sports,sports_activity_location,A
+Sports,sports_club,A
+Sports,sports_coaching,A
+Sports,sports_complex,A
+Sports,sports_school,A
+Sports,stadium,A
+Sports,swimming_pool,A
+Sports,tennis_court,A
+Transportation,airport,A
+Transportation,airstrip,A
+Transportation,bike_sharing_station,A
+Transportation,bridge,A
+Transportation,bus_station,A
+Transportation,bus_stop,A
+Transportation,ferry_service,A
+Transportation,ferry_terminal,A
+Transportation,heliport,A
+Transportation,international_airport,A
+Transportation,light_rail_station,A
+Transportation,park_and_ride,A
+Transportation,subway_station,A
+Transportation,taxi_service,A
+Transportation,taxi_stand,A
+Transportation,toll_station,A
+Transportation,train_station,A
+Transportation,train_ticket_office,A
+Transportation,tram_stop,A
+Transportation,transit_depot,A
+Transportation,transit_station,A
+Transportation,transit_stop,A
+Transportation,transportation_service,A
+Transportation,truck_stop,A
+Additional (Table B),administrative_area_level_3,B
+Additional (Table B),administrative_area_level_4,B
+Additional (Table B),administrative_area_level_5,B
+Additional (Table B),administrative_area_level_6,B
+Additional (Table B),administrative_area_level_7,B
+Additional (Table B),archipelago,B
+Additional (Table B),colloquial_area,B
+Additional (Table B),continent,B
+Additional (Table B),establishment,B
+Additional (Table B),finance,B
+Additional (Table B),food,B
+Additional (Table B),general_contractor,B
+Additional (Table B),geocode,B
+Additional (Table B),health,B
+Additional (Table B),intersection,B
+Additional (Table B),landmark,B
+Additional (Table B),natural_feature,B
+Additional (Table B),neighborhood,B
+Additional (Table B),place_of_worship,B
+Additional (Table B),plus_code,B
+Additional (Table B),point_of_interest,B
+Additional (Table B),political,B
+Additional (Table B),postal_code_prefix,B
+Additional (Table B),postal_code_suffix,B
+Additional (Table B),postal_town,B
+Additional (Table B),premise,B
+Additional (Table B),route,B
+Additional (Table B),street_address,B
+Additional (Table B),sublocality,B
+Additional (Table B),sublocality_level_1,B
+Additional (Table B),sublocality_level_2,B
+Additional (Table B),sublocality_level_3,B
+Additional (Table B),sublocality_level_4,B
+Additional (Table B),sublocality_level_5,B
+Additional (Table B),subpremise,B
+Additional (Table B),town_square,B
